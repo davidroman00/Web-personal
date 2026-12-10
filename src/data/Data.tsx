@@ -40,16 +40,18 @@ export const data = {
       title: "My work",
       works: [
         {
-          title: "Alfajorpedia",
-          src: "alfajor",
+          title: "ItsGreener",
+          src: "its",
           description: (
             <>
-              A responsive website featuring a catalogue with a large listing of
-              alfajores, a typically Argentinian product, and other related
-              content. The project is still in development and, slowly, more
-              alfajores are being added to the list. <br />
+              A complete redesign of ItsGreeners corporate website. I was
+              directly involved in building the frontend and the full backend
+              (including content management and the database), deploying to
+              production, and managing the DNS zones. <br />
+              A mobile version is not yet available.
+              <br />
               <a
-                href="https://alfajorpedia.com/"
+                href="https://itsgreener.com/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -60,17 +62,16 @@ export const data = {
           ),
         },
         {
-          title: "TR-greener",
-          src: "tr",
+          title: "Alfajorpedia",
+          src: "alfajor",
           description: (
             <>
-              This responsive website was developed with the intention of
-              helping the itsgreener brand break into Türkiye. However,
-              production was halted just before completion and, currently, the
-              page does not have the final images.
-              <br />
+              A responsive website featuring a catalogue with a large listing of
+              alfajores, a typically Argentinian product, and other related
+              content. The project is still in development and, slowly, more
+              alfajores are being added to the list. <br />
               <a
-                href="https://tr.itsgreener.com/"
+                href="https://alfajorpedia.com/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -99,8 +100,8 @@ export const data = {
             <>
               The last project I participated in at university: a video game in
               which you play as Viktra, a young woman raised by cultists, who
-              flees upon discovering her sect&apos;s plan to resurrect Cthulhu and
-              destroy the world. <br />
+              flees upon discovering her sect&apos;s plan to resurrect Cthulhu
+              and destroy the world. <br />
               <a
                 href="https://github.com/Luxary-Arxer/El-Despertar-de-Cthulhu/releases/tag/Beta-Revisada"
                 target="_blank"
@@ -194,16 +195,19 @@ export const data = {
       title: "Mi trabajo",
       works: [
         {
-          title: "Alfajorpedia",
-          src: "alfajor",
+          title: "ItsGreener",
+          src: "its",
           description: (
             <>
-              Una página web responsive donde se encuentra un catálogo con un
-              gran listado de alfajores, un producto típicamente argentino, y
-              otros contenidos relacionados. El proyecto sigue en desarrollo y,
-              poco a poco, se van añadiendo más alfajores a la lista. <br />
+              Este es el resultado del rediseño completo de la página web
+              corporativa de ItsGreener. Participé directamente en la creación
+              de su frontend adaptado a diferentes formatos de escritorio,
+              backend completo con gestión de contenido y base de datos y
+              despliegue en producción y gestión de las zonas DNS. <br />
+              La versión móvil aún está en desarrollo.
+              <br />
               <a
-                href="https://alfajorpedia.com/"
+                href="https://itsgreener.com/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -214,17 +218,16 @@ export const data = {
           ),
         },
         {
-          title: "TR-greener",
-          src: "tr",
+          title: "Alfajorpedia",
+          src: "alfajor",
           description: (
             <>
-              Esta página web responsive se desarrolló con la intención de
-              ayudar a la marca itsgreener a introducirse en Turquía. Sin
-              embargo, la producción se frenó justo antes de terminarse y,
-              actualmente, la página no dispone de las imágenes finales.
-              <br />
+              Una página web responsive donde se encuentra un catálogo con un
+              gran listado de alfajores, un producto típicamente argentino, y
+              otros contenidos relacionados. El proyecto sigue en desarrollo y,
+              poco a poco, se van añadiendo más alfajores a la lista. <br />
               <a
-                href="https://tr.itsgreener.com/"
+                href="https://alfajorpedia.com/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
